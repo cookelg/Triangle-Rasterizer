@@ -20,7 +20,7 @@
       "-o",
       "build/display.o"
     ],
-    "directory": "/home/lgcooke/Projects/Triangle-Rasterizer",
+    "directory": "/home/cookelg/Projects/Triangle-Rasterizer",
     "output": "build/display.o"
   },
   {
@@ -44,7 +44,7 @@
       "-o",
       "build/main.o"
     ],
-    "directory": "/home/lgcooke/Projects/Triangle-Rasterizer",
+    "directory": "/home/cookelg/Projects/Triangle-Rasterizer",
     "output": "build/main.o"
   },
   {
@@ -68,7 +68,7 @@
       "-o",
       "build/vec2.o"
     ],
-    "directory": "/home/lgcooke/Projects/Triangle-Rasterizer",
+    "directory": "/home/cookelg/Projects/Triangle-Rasterizer",
     "output": "build/vec2.o"
   }
 ]
