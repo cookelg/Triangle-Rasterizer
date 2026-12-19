@@ -1,0 +1,74 @@
+[
+  {
+    "file": "src/display.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-std=c17",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-Wpedantic",
+      "-fsanitize=address,undefined",
+      "-Iinclude",
+      "-MMD",
+      "-MP",
+      "-I/usr/include/SDL2",
+      "-D_GNU_SOURCE=1",
+      "-D_REENTRANT",
+      "-c",
+      "src/display.c",
+      "-o",
+      "build/display.o"
+    ],
+    "directory": "/home/lgcooke/Projects/Triangle-Rasterizer",
+    "output": "build/display.o"
+  },
+  {
+    "file": "src/main.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-std=c17",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-Wpedantic",
+      "-fsanitize=address,undefined",
+      "-Iinclude",
+      "-MMD",
+      "-MP",
+      "-I/usr/include/SDL2",
+      "-D_GNU_SOURCE=1",
+      "-D_REENTRANT",
+      "-c",
+      "src/main.c",
+      "-o",
+      "build/main.o"
+    ],
+    "directory": "/home/lgcooke/Projects/Triangle-Rasterizer",
+    "output": "build/main.o"
+  },
+  {
+    "file": "src/vec2.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-std=c17",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-Wpedantic",
+      "-fsanitize=address,undefined",
+      "-Iinclude",
+      "-MMD",
+      "-MP",
+      "-I/usr/include/SDL2",
+      "-D_GNU_SOURCE=1",
+      "-D_REENTRANT",
+      "-c",
+      "src/vec2.c",
+      "-o",
+      "build/vec2.o"
+    ],
+    "directory": "/home/lgcooke/Projects/Triangle-Rasterizer",
+    "output": "build/vec2.o"
+  }
+]
