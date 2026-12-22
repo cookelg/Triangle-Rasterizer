@@ -64,7 +64,7 @@ void clear_framebuffer(uint32_t color) {
 }
 
 void fix_framerate(void) {
-    static int32_t previous_frame_time = 0;
+    static uint32_t previous_frame_time = 0;
     int time_ellapsed = SDL_GetTicks() - previous_frame_time;
     int time_to_wait = MILLISECS_PER_FRAME - time_ellapsed;
     if (time_to_wait > 0 && time_to_wait < MILLISECS_PER_FRAME) {

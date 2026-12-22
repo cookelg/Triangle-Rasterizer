@@ -1,5 +1,6 @@
 #include "vec2.h"
 #include <math.h>
+#include <stdbool.h>
 
 vec2_t vec2_new(float x, float y) {
     vec2_t result = {x, y};
@@ -31,6 +32,15 @@ float vec2_length(vec2_t *v) { return sqrt(v->x * v->x + v->y * v->y); }
 float vec2_dot(vec2_t *a, vec2_t *b) { return (a->x * b->x) + (a->y * b->y); }
 
 float vec2_cross(vec2_t *a, vec2_t *b) { return a->x * b->y - a->y * b->x; }
+
+float triangle_determinate(vec2_t *v0, vec2_t *v1, vec2_t *v2) {
+    return v2->x * (v0->y - v1->y) + v2->y * (v1->x - v0->x) +
+           (v0->x * v1->y - v0->y * v1->x);
+}
+
+bool is_flipped(vec2_t *v0, vec2_t *v1, vec2_t *v2) {
+    return triangle_determinate(v0, v1, v2) < 0;
+}
 
 void vec2_normalize(vec2_t *v) {
     float length = vec2_length(v);

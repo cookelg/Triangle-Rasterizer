@@ -1,6 +1,7 @@
 #ifndef VEC2_H
 #define VEC2_H
 
+#include <stdbool.h>
 typedef struct {
     float x, y;
 } vec2_t;
@@ -13,6 +14,8 @@ vec2_t vec2_div(vec2_t *v, float factor);
 float vec2_length(vec2_t *v);
 float vec2_dot(vec2_t *a, vec2_t *b);
 float vec2_cross(vec2_t *a, vec2_t *b);
+float triangle_determinate(vec2_t *v0, vec2_t *v1, vec2_t *v2);
+bool is_flipped(vec2_t *v0, vec2_t *v1, vec2_t *v2);
 void vec2_normalize(vec2_t *v);
 
 vec2_t vec2_rotate(vec2_t v, vec2_t center, float angle);
