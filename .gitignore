@@ -57,3 +57,5 @@ dkms.conf
 # Build output
 /TriangleRasterizer
 /build/
+
+Session.vim
